@@ -1,13 +1,12 @@
 import React, { useState } from "react";
 
-const Form = () => {
+const Signup = () => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
   const handleClick = (e) => {
-
     console.log("Email:", email);
     console.log("Password:", password);
   };
@@ -20,7 +19,6 @@ const Form = () => {
     else setError("");
   };
 
-
   return (
     <div>
       <form>
@@ -31,10 +29,11 @@ const Form = () => {
             value={email}
             onChange={handleChange}
             placeholder="Enter your email"
+            autoComplete="current-username"
             required
           />
-          
-          {error && <p style={{ color: "red" }}>{error}</p>} 
+
+          {error && <p style={{ color: "red" }}>{error}</p>}
         </div>
         <div className="">
           <label>Password</label>
@@ -43,6 +42,7 @@ const Form = () => {
             placeholder="Enter your password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
+            autoComplete="current-password"
             required
           />
         </div>
@@ -56,4 +56,4 @@ const Form = () => {
   );
 };
 
-export default Form;
+export default Signup;
