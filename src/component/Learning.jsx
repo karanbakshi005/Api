@@ -8,7 +8,7 @@ const Learning = () => {
     try {
       const response = await fetch("https://jsonplaceholder.typicode.com/posts");
       const result = await response.json();
-      setData(result);
+      setData(result);  
     } catch (error) {
       console.error("Error fetching data:", error);
     } finally {

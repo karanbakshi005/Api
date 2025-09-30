@@ -12,6 +12,8 @@ const Navbar = () => {
             <li><Link to="handle">Handle</Link></li>
             <li><Link to="home">Home</Link></li>
             <li><Link to="learning">Learning</Link></li>
+            <li><Link to="formik">Formik</Link></li>
+            <li><Link to="axios">Axios</Link></li>
         </ul>
       </nav>
     </div>
